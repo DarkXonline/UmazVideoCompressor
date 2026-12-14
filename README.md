@@ -52,4 +52,4 @@ This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**
 
 ## Disclaimer
 
-The application icon uses a screenshot from *Uma Musume: Pretty Derby* © Cygames, Inc. This is a free, non-commercial fan project and is not affiliated with, endorsed by, or sponsored by Cygames, Inc. The image will be removed immediately upon request from the rights holder.
+The application icon is based on a fan edit/meme of *Uma Musume: Pretty Derby* © Cygames, Inc. This is a free, non-commercial fan project and is not affiliated with, endorsed by, or sponsored by Cygames, Inc. The image will be removed immediately upon request from the rights holder.
